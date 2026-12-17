@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久我撒额亲稍等我久久_久久我撒额亲稍等我久久品牌故事_久久我撒额亲稍等我久久生活方式</title>
+<meta name="description" content="久久我撒额亲稍等我久久品牌官方网站，呈现久久我撒额亲稍等我久久的品牌理念、工艺标准、产品系列与用户故事，倡导沉静专注的生活方式。">
+<meta name="keywords" content="久久我撒额亲稍等我久久,久久我撒额亲稍等我久久品牌,久久我撒额亲稍等我久久生活方式">
+<meta name="author" content="久久我撒额亲稍等我久久">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="久久我撒额亲稍等我久久_品牌官方网站">
+<meta property="og:description" content="久久我撒额亲稍等我久久：以沉静之心，做经得起时间的事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f5c55;
+  --primary-dark:#16423d;
+  --primary-light:#2f7d73;
+  --accent:#c98a3e;
+  --accent-soft:#f0dcc0;
+  --ink:#1d2422;
+  --ink-soft:#4a5552;
+  --muted:#6f7b78;
+  --bg:#f7f9f8;
+  --bg-alt:#eef3f2;
+  --card:#ffffff;
+  --line:#d8e2e0;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(22,66,61,.10);
+  --shadow-lg:0 18px 48px rgba(22,66,61,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+
+/* 顶部公告 */
+.topbar{
+  background:linear-gradient(90deg,var(--primary-dark),var(--primary-light));
+  color:#eaf3f1;font-size:.83rem;letter-spacing:.02em;
+}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.5rem;padding-bottom:.5rem;flex-wrap:wrap;}
+.topbar span{opacity:.92;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,249,248,.92);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.02rem;letter-spacing:.01em;color:var(--primary-dark);
+  line-height:1.2;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800;
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.16em;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--primary-dark);
+  width:2.6rem;height:2.6rem;border-radius:10px;font-size:1.1rem;cursor:pointer;align-items:center;justify-content:center;
+}
+.main-nav ul{display:flex;gap:.15rem;align-items:center;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s ease,color .2s ease;
+}
+.main-nav a:hover,.main-nav a.is-active{background:var(--bg-alt);color:var(--primary-dark);}
+.nav-cta{
+  background:var(--primary)!important;color:#fff!important;border-radius:10px!important;padding:.55rem 1rem!important;font-weight:600;
+  transition:transform .18s ease,background .2s ease;
+}
+.nav-cta:hover{background:var(--primary-dark)!important;transform:translateY(-1px);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(201,138,62,.18),transparent 60%),
+    linear-gradient(160deg,#e7efee 0%,#f7f9f8 46%,#eef3f2 100%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--accent-soft);color:#7a4f16;
+  font-size:.78rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;letter-spacing:.03em;
+}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);margin:1rem 0 .9rem;letter-spacing:-.01em;color:var(--primary-dark);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);max-width:34em;margin:0 0 1.5rem;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 24px rgba(31,92,85,.28);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 14px 32px rgba(31,92,85,.34);}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary-light);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.2;}
+.hero-stats div span{font-size:.8rem;color:var(--muted);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff;
+  transform:rotate(.6deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* 通用 section */
+section{padding:3.6rem 0;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2.05rem);color:var(--primary-dark);margin:.5rem 0 .7rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.alt{background:var(--bg-alt);}
+
+/* 品牌理念 */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(238px,1fr));gap:1.2rem;}
+.pillar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.35rem;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--primary-light);}
+.pillar .num{
+  width:2.5rem;height:2.5rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--bg-alt);color:var(--primary-dark);font-weight:800;font-size:.9rem;margin-bottom:.9rem;
+}
+.pillar h3{font-size:1.05rem;margin-bottom:.5rem;}
+.pillar p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 产品筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:all .2s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+.search-box{
+  display:flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:.3rem .3rem .3rem .9rem;margin-left:auto;min-width:214px;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.88rem;padding:.35rem 0;width:100%;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;}
+.search-box button{
+  border:0;background:var(--bg-alt);color:var(--primary-dark);border-radius:999px;
+  padding:.36rem .85rem;font-size:.8rem;cursor:pointer;font-weight:600;font-family:inherit;
+}
+.search-box button:hover{background:var(--primary);color:#fff;}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1.35rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.card-img{position:relative;overflow:hidden;background:var(--bg-alt);}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,66,61,.88);color:#fff;
+  font-size:.72rem;padding:.22rem .62rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.45rem;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .95rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.8rem;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:all .2s ease;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:#8a5a1c;}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;}
+.fav-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);}
+.fav-btn.saved{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);font-size:.92rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* 工艺时间线 */
+.timeline{position:relative;padding-left:0;}
+.timeline ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step;}
+.timeline li{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem 1.3rem;counter-increment:step;
+}
+.timeline li::before{
+  content:"0" counter(step);position:absolute;top:-.9rem;left:1.2rem;
+  background:var(--primary);color:#fff;font-size:.76rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+}
+.timeline li h3{font-size:.98rem;margin-bottom:.4rem;}
+.timeline li p{font-size:.86rem;color:var(--ink-soft);margin:0;}
+
+/* 用户故事 */
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;
+  display:flex;flex-direction:column;gap:1rem;
+}
+.story blockquote{margin:0;font-size:.94rem;color:var(--ink-soft);}
+.story .who{display:flex;align-items:center;gap:.7rem;}
+.story .who img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;border:2px solid var(--accent-soft);}
+.story .who strong{font-size:.9rem;display:block;}
+.story .who span{font-size:.76rem;color:var(--muted);}
+.story-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:auto;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:.4rem .82rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);background:#fff;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.25rem;
+  font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;line-height:1;transition:transform .25s ease;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.25rem 1.15rem;font-size:.9rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary-light));
+  color:#eaf3f1;border-radius:22px;padding:2.6rem 2rem;display:grid;gap:1.4rem;
+  grid-template-columns:1.1fr .9fr;align-items:center;box-shadow:var(--shadow-lg);
+}
+.subscribe h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;margin-bottom:.6rem;}
+.subscribe p{margin:0;font-size:.92rem;opacity:.88;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1;min-width:170px;border:0;border-radius:11px;padding:.78rem 1rem;font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.sub-form button{
+  border:0;border-radius:11px;padding:.78rem 1.35rem;background:var(--accent);color:#fff;font-weight:700;
+  cursor:pointer;font-size:.9rem;font-family:inherit;transition:transform .18s ease,background .2s ease;
+}
+.sub-form button:hover{background:#b3772f;transform:translateY(-2px);}
+.form-msg{font-size:.82rem;min-height:1.2rem;opacity:.95;}
+
+/* 页脚 */
+.site-footer{background:#14332f;color:#c9d8d5;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.85rem;}
+.site-footer p{font-size:.86rem;line-height:1.8;color:#a9bfbb;margin:0 0 .8rem;}
+.site-footer a{color:#c9d8d5;font-size:.86rem;transition:color .2s ease;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.42rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8ba5a1;
+}
+
+/* 回顶 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--primary-dark);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:rgba(20,51,47,.94);color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.86rem;
+  opacity:0;visibility:hidden;transition:all .28s ease;pointer-events:none;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{transform:none;max-width:640px;}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 1.1rem 1rem;display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.1rem;}
+  .main-nav a{padding:.72rem .8rem;}
+  .nav-cta{text-align:center;margin-top:.4rem;}
+  section{padding:2.6rem 0;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .search-box{margin-left:0;width:100%;}
+  .hero-stats{gap:1.2rem;}
+  .topbar .container{font-size:.78rem;}
+}
+@media (max-width:480px){
+  .container{padding:0 1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn{width:100%;}
+  .hero-actions{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:.01ms!important;transition-duration:.01ms!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>久久我撒额亲稍等我久久 · 2026 冬季新章已上线</span>
+    <span>服务时间 09:00–21:00 · 全国统一咨询渠道</span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="久久我撒额亲稍等我久久 首页">
+      <span class="logo-mark" aria-hidden="true">久</span>
+      <span>久久我撒额亲稍等我久久<small>SHINE &amp; STAY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">品牌理念</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#craft">工艺标准</a></li>
+        <li><a href="#stories">用户故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">沉静专注 · 长期主义</span>
+      <h1 id="heroTitle">久久我撒额亲稍等我久久，<br>把<em>时间</em>做成值得等待的日常</h1>
+      <p class="lead">久久我撒额亲稍等我久久以慢工细作的方式，重新定义生活的节奏。我们不追逐一时的喧响，而是用稳定的品质、透明的工艺与妥帖的细节，陪伴每一位用户度过漫长而具体的每一天。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#series">浏览产品系列</a>
+        <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12 年</strong><span>持续打磨的工艺积累</span></div>
+        <div><strong>38 道</strong><span>可追溯的质检节点</span></div>
+        <div><strong>96%</strong><span>用户愿意再次选择</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200&q=70"
+           alt="久久我撒额亲稍等我久久品牌工作台上的手工制作场景" width="1200" height="900" loading="eager" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Brand Philosophy</span>
+      <h2 id="aboutTitle">久久我撒额亲稍等我久久 的品牌理念</h2>
+      <p>名称里的“久久”，既是时间的尺度，也是对品质的承诺。久久我撒额亲稍等我久久相信，真正长久的事物，往往诞生于不慌不忙的坚持之中。</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <span class="num" aria-hidden="true">01</span>
+        <h3>以时间换质感</h3>
+        <p>从原料甄选到成品交付，久久我撒额亲稍等我久久坚持每个环节留出足够的时间。我们不压缩等待，因为从容带来的质感，会在日常使用中被反复印证。</p>
+      </article>
+      <article class="pillar">
+        <span class="num" aria-hidden="true">02</span>
+        <h3>透明可追溯</h3>
+        <p>每一件久久我撒额亲稍等我久久的产品都附带完整工艺记录，来源、批次与检验结果清晰可查，让信任建立在看得见的事实之上。</p>
+      </article>
+      <article class="pillar">
+        <span class="num" aria-hidden="true">03</span>
+        <h3>克制的设计</h3>
+        <p>去掉多余的装饰，保留必要的结构。久久我撒额亲稍等我久久的设计语言强调耐看与顺手，让形式服务于真实的使用场景。</p>
+      </article>
+      <article class="pillar">
+        <span class="num" aria-hidden="true">04</span>
+        <h3>长期的陪伴</h3>
+        <p>品牌提供持续多年的维护与咨询支持。选择久久我撒额亲稍等我久久，意味着在未来的很长一段时间里，都有人为你的使用体验负责。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="series" class="alt" aria-labelledby="seriesTitle">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Collections</span>
+      <h2 id="seriesTitle">久久我撒额亲稍等我久久 产品系列</h2>
+      <p>按使用场景划分的四个系列，覆盖日常、专注、出行与礼赠。点击标签筛选，或输入关键词快速查找适合你的那一款。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="产品系列筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="daily" aria-pressed="false">日常</button>
+      <button class="chip" data-filter="focus" aria-pressed="false">专注</button>
+      <button class="chip" data-filter="travel" aria-pressed="false">出行</button>
+      <button class="chip" data-filter="gift" aria-pressed="false">礼赠</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索系列名称或关键词" aria-label="搜索产品系列">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+
+    <div class="grid-cards" id="cardGrid">
+      <article class="card" data-cat="daily" data-name="晨间日常系列 久久我撒额亲稍等我久久">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="久久我撒额亲稍等我久久晨间日常系列产品陈列图" width="800" height="500" loading="lazy">
+          <span class="card-tag">日常</span>
+        </div>
+        <div class="card-body">
+          <h3>晨间日常系列</h3>
+          <p>为每天醒来的第一个小时设计，触感温润、便于收纳，让久久我撒额亲稍等我久久的日常陪伴自然融入清晨的节奏。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="focus" data-name="静心专注系列 久久我撒额亲稍等我久久">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="久久我撒额亲稍等我久久静心专注系列在书桌上的使用场景" width="800" height="500" loading="lazy">
+          <span class="card-tag">专注</span>
+        </div>
+        <div class="card-body">
+          <h3>静心专注系列</h3>
+          <p>以降低干扰为目标，久久我撒额亲稍等我久久静心专注系列在细节上做了减噪处理，帮助使用者在长时间工作中保持稳定状态。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">214</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="travel" data-name="轻装出行系列 久久我撒额亲稍等我久久">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="久久我撒额亲稍等我久久轻装出行系列随行装备展示" width="800" height="500" loading="lazy">
+          <span class="card-tag">出行</span>
+        </div>
+        <div class="card-body">
+          <h3>轻装出行系列</h3>
+          <p>重量与强度之间取得平衡，久久我撒额亲稍等我久久轻装出行系列适合通勤与短途旅程，携带负担更轻，使用体验更稳。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">96</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="gift" data-name="时光礼赠系列 久久我撒额亲稍等我久久">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=800&q=70" alt="久久我撒额亲稍等我久久时光礼赠系列精美包装" width="800" height="500" loading="lazy">
+          <span class="card-tag">礼赠</span>
+        </div>
+        <div class="card-body">
+          <h3>时光礼赠系列</h3>
+          <p>包装克制而体面，久久我撒额亲稍等我久久时光礼赠系列支持定制卡片与手写备注，适合在重要节点传递郑重的心意。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">173</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="daily" data-name="居家收纳日常系列 久久我撒额亲稍等我久久">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="久久我撒额亲稍等我久久居家收纳系列在客厅中的摆放效果" width="800" height="500" loading="lazy">
+          <span class="card-tag">日常</span>
+        </div>
+        <div class="card-body">
+          <h3>居家收纳日常系列</h3>
+          <p>围绕空间秩序展开的久久我撒额亲稍等我久久日常系列，模块化结构可根据家庭规模灵活增减，让整理这件事变得轻松。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">84</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="focus" data-name="长时陪伴专注系列 久久我撒额亲稍等我久久">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="久久我撒额亲稍等我久久长时陪伴系列在办公环境中的细节特写" width="800" height="500" loading="lazy">
+          <span class="card-tag">专注</span>
+        </div>
+        <div class="card-body">
+          <h3>长时陪伴专注系列</h3>
+          <p>面向需要长时间使用的人群，久久我撒额亲稍等我久久在材质与结构上反复验证，力求在高频使用下依然稳定可靠。</p>
+          <div class="card-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">141</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的系列，试试“日常”“专注”“出行”或“礼赠”等关键词。</p>
+  </div>
+</section>
+
+<section id="craft" aria-labelledby="craftTitle">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Craft &amp; Standards</span>
+      <h2 id="craftTitle">久久我撒额亲稍等我久久 的四步工艺标准</h2>
+      <p>久久我撒额亲稍等我久久把工艺拆解为四个可检验的阶段。每个阶段都有明确的负责人与记录，确保标准不是口号，而是日常。</p>
+    </div>
+    <div class="timeline">
+      <ol>
+        <li>
+          <h3>选料</h3>
+          <p>久久我撒额亲稍等我久久只采用来源清晰、参数稳定的原料，并对每一批次进行外观与一致性双重核验，杜绝以次充好。</p>
+        </li>
+        <li>
+          <h3>成型</h3>
+          <p>在恒温恒湿的作业环境中完成基础成型，久久我撒额亲稍等我久久要求误差控制在设定范围之内，为后续工序留出余量。</p>
+        </li>
+        <li>
+          <h3>装配</h3>
+          <p>由经验丰富的技师手工完成关键装配节点，久久我撒额亲稍等我久久对每一处结合位置进行触感与结构复核，减少返工。</p>
+        </li>
+        <li>
+          <h3>质检</h3>
+          <p>38 道质检节点逐项打卡，久久我撒额亲稍等我久久的质检记录随产品归档，用户可凭借批次编号查询相关检验信息。</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="stories" class="alt" aria-labelledby="storiesTitle">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">User Stories</span>
+      <h2 id="storiesTitle">来自久久我撒额亲稍等我久久 用户的真实反馈</h2>
+      <p>这些反馈来自不同城市的普通使用者。他们的日常,构成了久久我撒额亲稍等我久久存在的理由。点赞与收藏会实时更新，欢迎留下你的痕迹。</p>
+    </div>
+    <div class="stories">
+      <article class="story">
+        <blockquote>“用了大半年，最打动我的是它没有明显的老化痕迹。久久我撒额亲稍等我久久在细节上的耐心，用久了才体会得到。”</blockquote>
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="久久我撒额亲稍等我久久用户林女士的头像" width="120" height="120" loading="lazy">
+          <div><strong>林女士</strong><span>上海 · 设计从业者</span></div>
+        </div>
+        <div class="story-actions">
+          <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">57</span></button>
+          <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="story">
+        <blockquote>“我把它当成每天开工前的一个小仪式。久久我撒额亲稍等我久久没有夸张的噱头，但手感和结构都很扎实。”</blockquote>
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="久久我撒额亲稍等我久久用户陈先生的头像" width="120" height="120" loading="lazy">
+          <div><strong>陈先生</strong><span>成都 · 软件工程师</span></div>
+        </div>
+        <div class="story-actions">
+          <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">39</span></button>
+          <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="story">
+        <blockquote>“买来送给朋友，包装和卡片都很有分寸。久久我撒额亲稍等我久久的礼赠系列，替我把心意说得更完整。”</blockquote>
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=70" alt="久久我撒额亲稍等我久久用户周女士的头像" width="120" height="120" loading="lazy">
+          <div><strong>周女士</strong><span>杭州 · 品牌策划</span></div>
+        </div>
+        <div class="story-actions">
+          <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">42</span></button>
+          <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于久久我撒额亲稍等我久久的常见问题</h2>
+      <p>点击问题可展开查看解答。若仍有疑问，可通过页脚的咨询渠道与久久我撒额亲稍等我久久团队取得联系。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久久我撒额亲稍等我久久的交付周期一般多久？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">常规系列在下单后 3 至 5 个工作日内发出；带定制卡片的礼赠系列需额外预留 2 个工作日。逢大促节点，久久我撒额亲稍等我久久会提前公布发货安排。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何查看产品的批次与质检记录？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">每件久久我撒额亲稍等我久久产品都带有唯一批次编号，在随附卡片或包装内侧可找到。凭编号即可查询对应的质检节点记录与原料来源说明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">长期使用之后的维护服务包含哪些内容？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">久久我撒额亲稍等我久久提供使用咨询、基础清洁指导与结构复核建议。符合条件的系列可预约到店检查，具体以当次服务说明为准。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久久我撒额亲稍等我久久的礼赠定制支持哪些形式？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">支持手写卡片、定制祝福语与指定配送时间。久久我撒额亲稍等我久久建议提前确认收件信息，以免影响重要节点的送达安排。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">是否可以在线下近距离体验产品？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。久久我撒额亲稍等我久久在多个城市设有体验点，支持预约制到店。请通过页面下方的预约入口提交时间与人数，工作人员会与你确认。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join" aria-labelledby="joinTitle">
+  <div class="container">
+    <div class="subscribe">
+      <div>
+        <h2 id="joinTitle">预约久久我撒额亲稍等我久久的体验与资讯</h2>
+        <p>留下你的邮箱，第一时间获取久久我撒额亲稍等我久久新系列发布、工艺开放日与线下体验点安排。我们不会发送与品牌无关的内容。</p>
+      </div>
+      <form class="sub-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+        <button type="submit">提交预约</button>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>久久我撒额亲稍等我久久</h3>
+        <p>久久我撒额亲稍等我久久以沉静专注的方式，把时间做成值得等待的日常。我们相信，长期主义不是姿态，而是可以被使用的品质。</p>
+        <p>品牌工作时间：周一至周日 09:00–21:00</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#craft">工艺标准</a></li>
+          <li><a href="#stories">用户故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">预约体验</a></li>
+          <li><a href="#series">系列筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与资讯</h3>
+        <ul>
+          <li><a href="#join">订阅品牌资讯</a></li>
+          <li><a href="#stories">阅读用户故事</a></li>
+          <li><a href="#craft">了解工艺记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久我撒额亲稍等我久久 · 保留所有权利</span>
+      <span>久久我撒额亲稍等我久久 品牌官方网站</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"久久我撒额亲稍等我久久",
+  "url":"https://www.example.com/",
+  "description":"久久我撒额亲稍等我久久品牌官方网站，呈现品牌理念、工艺标准、产品系列与用户故事。",
+  "slogan":"把时间做成值得等待的日常",
+  "foundingDate":"2014",
+  "areaServed":"中国"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久久我撒额亲稍等我久久",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function syncTop(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+    syncNav();
+  }
+  window.addEventListener('scroll', syncTop, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var countEl = btn.querySelector('.like-count');
+    var base = parseInt(countEl.textContent, 10) || 0;
+    var liked = btn.classList.toggle('liked');
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    countEl.textContent = liked ? base + 1 : Math.max(0, base - 1);
+    btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    showToast(liked ? '已为久久我撒额亲稍等我久久内容点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var saved = btn.classList.toggle('saved');
+    btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入你的久久我撒额亲稍等我久久收藏夹' : '已取消收藏');
+  });
+
+  /* 系列筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      var n = applyFilter();
+      showToast('已筛选：' + chip.textContent + (n ? '（' + n + ' 个系列）' : '（暂无结果）'));
+    });
+  });
+
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    var n = applyFilter();
+    if(q === ''){ showToast('请输入系列名称或关键词'); return; }
+    showToast(n ? '找到 ' + n + ' 个与“' + q + '”相关的系列' : '未找到“' + q + '”相关系列，请更换关键词');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applyFilter();
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '预约已提交，久久我撒额亲稍等我久久将向 ' + v + ' 发送确认信息。';
+    subEmail.value = '';
+    showToast('预约提交成功');
+  });
+
+  /* 复制当前链接 */
+  var footerBottom = document.querySelector('.footer-bottom span:first-child');
+  footerBottom.style.cursor = 'pointer';
+  footerBottom.title = '点击复制本页链接';
+  footerBottom.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  syncTop();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
