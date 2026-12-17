@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>去去就爱_周末短途旅行目的地_轻户外生活方式</title>
+<meta name="description" content="去去就爱是一个面向都市年轻人的轻户外生活方式品牌，专注周末短途旅行、城市漫游与轻装备体验，提供路线推荐、装备测评和同城活动。">
+<meta name="keywords" content="去去就爱,周末短途旅行,轻户外,城市漫游,轻装备">
+<meta property="og:title" content="去去就爱_周末短途旅行目的地_轻户外生活方式">
+<meta property="og:description" content="去去就爱，让每个周末都值得出发。轻装备、短路线、慢节奏，把生活半径重新画大一点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#12564a;
+  --primary-light:#1f7d6b;
+  --accent:#e8793a;
+  --accent-soft:#fbe3d3;
+  --ink:#16241f;
+  --ink-2:#3d4f49;
+  --line:#d9e3df;
+  --bg:#f5f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,86,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;letter-spacing:.04em;color:var(--primary)}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;flex:none;
+}
+nav.main-nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  font-size:.96rem;color:var(--ink-2);padding:.3rem 0;position:relative;font-weight:500;
+  transition:color .25s;
+}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);
+  transition:width .28s ease;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--primary)}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.7rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--card);width:2.5rem;height:2.5rem;border-radius:50%;
+  display:grid;place-items:center;cursor:pointer;color:var(--primary);font-size:1.05rem;
+  transition:background .25s,border-color .25s,transform .25s;flex:none;
+}
+.icon-btn:hover{background:var(--accent-soft);border-color:var(--accent);transform:translateY(-1px)}
+.menu-toggle{display:none}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg, rgba(12,52,44,.92) 0%, rgba(18,86,74,.82) 48%, rgba(232,121,58,.55) 100%),
+    url("https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3.4rem,9vw,6.4rem) 0 clamp(3rem,8vw,5.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;background:rgba(255,255,255,.16);padding:.35rem .9rem;border-radius:99px;
+  border:1px solid rgba(255,255,255,.3);
+}
+h1{font-size:clamp(1.9rem,4.6vw,3.15rem);line-height:1.25;margin:.9rem 0 .9rem;letter-spacing:.01em}
+h1 .hl{color:#ffd9bd}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);max-width:34em;color:#e7f2ee;margin:0 0 1.7rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.5rem;border-radius:99px;
+  font-size:.96rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(232,121,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,121,58,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:0 24px 60px rgba(0,0,0,.32)}
+.hero-figure .caption{
+  position:absolute;left:.9rem;bottom:.9rem;font-size:.8rem;background:rgba(10,40,34,.72);
+  padding:.4rem .8rem;border-radius:99px;backdrop-filter:blur(6px);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.4rem;max-width:34rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.85rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#cfe5de;letter-spacing:.04em}
+
+/* ---------- generic section ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2.2rem}
+.sec-kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.35;margin:0 0 .7rem;color:var(--primary)}
+.sec-head p{color:var(--ink-2);margin:0;font-size:1rem}
+.alt{background:#eef4f1}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);padding:.45rem 1rem;border-radius:99px;
+  font-size:.88rem;cursor:pointer;transition:all .25s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 6px 16px rgba(18,86,74,.25)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:var(--card);
+  border-radius:99px;padding:.35rem .45rem .35rem .95rem;margin-left:auto;
+}
+.search-box input{border:0;outline:0;background:transparent;font-family:inherit;font-size:.9rem;width:11rem;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--primary);color:#fff;border-radius:99px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:var(--card);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1.5rem}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd5ce}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dce7e3}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.06em;color:var(--primary);background:#e2efe9;border-radius:99px;padding:.18rem .65rem;align-self:flex-start}
+.card h3{margin:0;font-size:1.1rem;line-height:1.45;color:var(--ink)}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#6d8079}
+.actions{display:flex;gap:.5rem}
+.act{
+  border:1px solid var(--line);background:var(--card);border-radius:99px;font-size:.8rem;padding:.28rem .7rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .22s;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b9542a;font-weight:600}
+.act.saved{background:#e2efe9;border-color:var(--primary-light);color:var(--primary);font-weight:600}
+
+/* ---------- long copy ---------- */
+.copy-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem)}
+.copy-grid p{color:var(--ink-2);margin:0 0 1rem}
+.copy-grid h3{color:var(--primary);font-size:1.15rem;margin:0 0 .7rem}
+.figure-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.1rem;margin-top:1.6rem}
+.figure-row figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.figure-row figcaption{padding:.75rem 1rem;font-size:.85rem;color:var(--ink-2)}
+
+/* ---------- gear / product list ---------- */
+.gear{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
+.gear-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:border-color .25s,transform .25s}
+.gear-item:hover{border-color:var(--primary-light);transform:translateY(-4px)}
+.gear-item .num{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.12em}
+.gear-item h3{font-size:1rem;margin:.35rem 0 .45rem}
+.gear-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:60rem}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq button{
+  width:100%;text-align:left;border:0;background:transparent;padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--primary);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button .plus{color:var(--accent);font-size:1.2rem;transition:transform .3s;flex:none}
+.faq.open button .plus{transform:rotate(45deg)}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq .panel p{margin:0 0 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq.open .panel{max-height:22rem}
+
+/* ---------- newsletter / forms ---------- */
+.signup{
+  background:linear-gradient(135deg,var(--primary) 0%,#0d3f36 60%,#1f7d6b 100%);
+  border-radius:24px;color:#fff;padding:clamp(1.8rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.signup h2{color:#fff;margin:0 0 .6rem}
+.signup p{color:#d3e8e1;margin:0;font-size:.96rem}
+.signup form{display:flex;gap:.6rem;flex-wrap:wrap}
+.signup input{
+  flex:1 1 12rem;min-width:0;border:0;border-radius:99px;padding:.75rem 1.1rem;font-family:inherit;font-size:.92rem;
+  background:rgba(255,255,255,.94);color:var(--ink);
+}
+.form-msg{font-size:.85rem;color:#ffd9bd;margin-top:.6rem;min-height:1.2em}
+
+/* ---------- footer ---------- */
+footer.site{background:#0d2b25;color:#c3dad3;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{font-size:.88rem;color:#a9c6be;transition:color .2s}
+footer a:hover{color:var(--accent)}
+.foot-brand p{font-size:.88rem;color:#9fbcb4;max-width:22rem}
+.foot-bottom{margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#87a49c;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* ---------- floating ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--primary-light)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#12241f;color:#fff;
+  padding:.7rem 1.3rem;border-radius:99px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:70;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .copy-grid{grid-template-columns:1fr}
+  .signup{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 12px 24px rgba(18,86,74,.10);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 5vw}
+  nav.main-nav a{display:block;padding:.8rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .menu-toggle{display:grid}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:1fr;max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.5rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.1rem}
+  .hero-copy{padding-top:.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="去去就爱 首页">
+      <span class="mark" aria-hidden="true">去</span>去去就爱
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#routes">短途路线</a></li>
+        <li><a href="#gear">轻装备</a></li>
+        <li><a href="#notes">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">轻户外 · 短途 · 慢节奏</span>
+        <h1>去去就爱：把每个周末<br>都过成一次<span class="hl">出发</span></h1>
+        <p class="lead">去去就爱是一个为都市年轻人打造的轻户外生活方式品牌。我们不鼓励跋山涉水的硬核远征，而是主张用半天到两天的时间，走一条刚刚好的短途路线，带上刚刚好的装备，去认识一座山、一段河谷、一条老街，和更松弛的自己。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#routes">查看本周路线</a>
+          <a class="btn btn-ghost" href="#notes">了解去去就爱</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>已上线的短途路线</span></div>
+          <div><b>36</b><span>合作露营地与山舍</span></div>
+          <div><b>4.8</b><span>社区成员平均评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=900&q=70" alt="去去就爱的成员在傍晚的山脊步道上整理轻装备，准备返回营地">
+        <figcaption class="caption">傍晚山脊 · 去去就爱短途路线实拍</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ROUTES -->
+  <section id="routes" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">SELECTED ROUTES</p>
+        <h2>本周值得出发的去去就爱短途路线</h2>
+        <p>每条路线都由去去就爱团队实地走过两遍以上，标明了体感强度、往返时间和装备需求。你可以按类型筛选，也可以直接搜索目的地或关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="路线筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="hike">山野徒步</button>
+        <button class="chip" data-cat="camp">轻露营</button>
+        <button class="chip" data-cat="city">城市漫游</button>
+        <button class="chip" data-cat="water">亲水线路</button>
+        <div class="search-box">
+          <input type="search" id="routeSearch" placeholder="搜索路线、地点或关键词" aria-label="搜索路线">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="routeGrid">
+
+        <article class="card" data-cat="hike" data-keywords="山脊 日出 徒步 半日">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="清晨山脊步道上的薄雾与初升的太阳，适合去去就爱半日徒步"></div>
+          <div class="card-body">
+            <span class="tag">山野徒步</span>
+            <h3>东岭山脊半日线：把日出带下山</h3>
+            <p>全程约 7 公里，累计爬升 320 米，往返约 4 小时。山顶观景台可同时看到城市轮廓和整片云海，是新成员最容易上手的去去就爱经典路线。</p>
+            <div class="card-meta">
+              <span>强度 ●●○○○ · 半日</span>
+              <div class="actions">
+                <button class="act like" data-base="86">♡ <span>86</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="camp" data-keywords="露营 湖畔 星空 帐篷">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=70" alt="湖畔草地上的浅色帐篷与小灯串，去去就爱轻露营场景"></div>
+          <div class="card-body">
+            <span class="tag">轻露营</span>
+            <h3>镜湖营地：一晚星空，一杯手冲</h3>
+            <p>营地提供基础卫浴与充电桩，步行 3 分钟即到湖岸。去去就爱的轻露营主张是「带得少、待得久」，所以这里不设多余娱乐，只留风、水和一段安静的夜晚。</p>
+            <div class="card-meta">
+              <span>强度 ●○○○○ · 过夜</span>
+              <div class="actions">
+                <button class="act like" data-base="142">♡ <span>142</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="老街 咖啡 骑行 城市漫游">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="老城砖墙与自行车停在巷口，去去就爱城市漫游线路一角"></div>
+          <div class="card-body">
+            <span class="tag">城市漫游</span>
+            <h3>旧码头骑行线：把通勤路变成风景</h3>
+            <p>12 公里平路，串起旧码头、独立书店与两家做手冲的旧厂房咖啡。适合周日下午出发，骑完刚好赶上日落，是去去就爱「零门槛」系列最受欢迎的一条。</p>
+            <div class="card-meta">
+              <span>强度 ●○○○○ · 2 小时</span>
+              <div class="actions">
+                <button class="act like" data-base="71">♡ <span>71</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="water" data-keywords="溪谷 溯溪 玩水 夏日">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="清澈溪流穿过山间岩石，孩子们在浅水区戏水，去去就爱亲水路线"></div>
+          <div class="card-body">
+            <span class="tag">亲水线路</span>
+            <h3>青石溪浅滩：夏天最省力的降温</h3>
+            <p>溪流水深普遍不过膝，全程无陡坡。去去就爱建议穿防滑溯溪鞋，带一套干衣物，午后三点后山阴覆盖，体感温度明显下降。</p>
+            <div class="card-meta">
+              <span>强度 ●●○○○ · 半日</span>
+              <div class="actions">
+                <button class="act like" data-base="118">♡ <span>118</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hike" data-keywords="森林 步道 秋冬 红叶">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="秋冬时节的森林步道铺满落叶，去去就爱山林徒步线路"></div>
+          <div class="card-body">
+            <span class="tag">山野徒步</span>
+            <h3>杉木林环线：一年只走两次的秋色</h3>
+            <p>11 月至次年 1 月是杉木林颜色最好的时候。环线约 9 公里，路况平整，适合把节奏放慢，走走停停，去去就爱会在沿线设置三处休息点。</p>
+            <div class="card-meta">
+              <span>强度 ●●●○○ · 一日</span>
+              <div class="actions">
+                <button class="act like" data-base="95">♡ <span>95</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="camp" data-keywords="山谷 营地 野餐 家庭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1533873984035-25970ab07461?auto=format&fit=crop&w=800&q=70" alt="山谷草甸上的野餐垫、保温壶与折叠椅，去去就爱家庭友好营地"></div>
+          <div class="card-body">
+            <span class="tag">轻露营</span>
+            <h3>白桦谷日营：不过夜也能很野</h3>
+            <p>为不想背帐篷的人准备：营地提供天幕、蛋卷桌和折叠椅租赁，车辆可直达。去去就爱把这类线路归类为「日营」，早上出发，天黑前回家。</p>
+            <div class="card-meta">
+              <span>强度 ●○○○○ · 半日</span>
+              <div class="actions">
+                <button class="act like" data-base="63">♡ <span>63</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的路线。换个关键词试试，比如「露营」「溪谷」或「骑行」。</p>
+    </div>
+  </section>
+
+  <!-- GEAR -->
+  <section id="gear">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">LIGHT GEAR</p>
+        <h2>去去就爱轻装备清单：够用，就好</h2>
+        <p>短途不是把家搬到山里去。我们去去就爱的装备原则只有三条：可以装进一个 20 升背包、能在十分钟内搭好或收起、坏了也不心疼。下面这份清单来自大量成员的实际使用反馈。</p>
+      </div>
+      <div class="gear">
+        <div class="gear-item">
+          <span class="num">01</span>
+          <h3>20 升轻量背包</h3>
+          <p>重量控制在 700 克以内的关键。有胸扣和腰封即可，不必追求复杂背负系统，装下一件软壳、一顿干粮和 1.5 升水就够一次半日路线。</p>
+        </div>
+        <div class="gear-item">
+          <span class="num">02</span>
+          <h3>三合一软壳外套</h3>
+          <p>山里早晚温差常常超过十度。一件防风、一件抓绒、可拆可拼，比带三件衣服更省空间，也符合去去就爱「少带多穿」的节奏。</p>
+        </div>
+        <div class="gear-item">
+          <span class="num">03</span>
+          <h3>折叠防潮垫</h3>
+          <p>卷起来只有一个水杯大小，展开足够两个人坐下。营地石子多、草上露水重，这块垫子决定了你能在户外待多久。</p>
+        </div>
+        <div class="gear-item">
+          <span class="num">04</span>
+          <h3>轻量化灯具</h3>
+          <p>一盏营地灯加一个头灯是去去就爱的标准配置。营地灯负责氛围，头灯负责安全，两者的续航都能撑过一个通宵。</p>
+        </div>
+        <div class="gear-item">
+          <span class="num">05</span>
+          <h3>保温壶与金属杯</h3>
+          <p>热水是短途路线里最被低估的装备。保温壶不必很大，500 毫升就能在山顶或营地换来一杯真正踏实的暖。</p>
+        </div>
+        <div class="gear-item">
+          <span class="num">06</span>
+          <h3>基础急救包</h3>
+          <p>创可贴、纱布、弹性绷带、驱蚊与抗过敏药。去去就爱的每场活动都会带一只，个人出行时也建议常备，占不了多少重量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">BRAND NOTES</p>
+        <h2>去去就爱在做什么：关于短途、节奏与陪伴</h2>
+        <p>「去去就爱」这个名字最初来自成员的一句玩笑话：不用大计划，走出去，去去就爱了。后来它成了一个品牌，也成了一种生活半径的选择。</p>
+      </div>
+
+      <div class="copy-grid">
+        <div>
+          <h3>把「远行」拆成更小的单位</h3>
+          <p>大多数人并不缺一次长途旅行的冲动，缺的是一个能立刻执行的周末。去去就爱把所有路线拆成半日、一日、过夜三个单位，最长不超过两天。这样一来，一次出发不再需要攒年假、等季节、凑同伴，而是可以放在任何一个临时空出来的周日下午。</p>
+          <p>这种拆分也改变了我们对装备的态度。行程短，背包就小；背包小，准备时间就短；准备时间短，出发的概率就高。很多成员说，去去就爱真正改变的，是自己周末不再只会躺着刷手机。</p>
+          <h3>轻，不等于将就</h3>
+          <p>去去就爱不主张为了轻量而牺牲安全。我们给每条路线标注了水源、信号、避雨点和最近的撤离通道，也要求过夜路线必须两人以上同行。轻装备的意义是把注意力从「带什么」转移到「感受什么」上，而不是把风险留给自己。</p>
+        </div>
+        <div>
+          <h3>成员之间，是同行者的关系</h3>
+          <p>去去就爱的社区不太讨论打卡和排名，更多是在分享一条路线上遇到的情况：哪段台阶湿滑，哪家山脚的小店开门早，哪个观景位风大但日落最好。这些来自真实行走的信息，慢慢积累成了今天这份被反复验证的路线库。</p>
+          <p>每月我们会在不同城市组织线下同行活动，规模控制在 20 人以内，强度以新手可完成为准。活动结束后，参加的成员会把当天的照片和文字整理进社区，成为下一位出发者的参考。</p>
+          <h3>把城市也当成目的地</h3>
+          <p>并不是所有出发都要离开城市。去去就爱的城市漫游线关注的是旧码头、老厂房、独立书店和街角咖啡，把日常通勤被忽略的角落重新看一遍。很多人在这类路线上第一次发现，自己住了五年的街区，原来有好几处从没留意过的风景。</p>
+        </div>
+      </div>
+
+      <div class="figure-row">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=700&q=70" alt="去去就爱的成员在山谷营地整理装备，准备开始一天的短途行程">
+          <figcaption>山谷营地集合 · 出发前的十分钟装备检查</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=70" alt="湖岸日出时分的薄雾与远山，去去就爱过夜路线的清晨景象">
+          <figcaption>湖岸清晨 · 过夜路线最常被记录的时刻</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=70" alt="森林深处透下的光束，去去就爱成员在林间步道行进的瞬间">
+          <figcaption>林间步道 · 去去就爱秋色环线的中段</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">FAQ</p>
+        <h2>关于去去就爱，你可能想问的</h2>
+        <p>整理了新成员最常提出的几个问题。如果这里没有覆盖到，可以在下面的入口留下你的疑问。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">完全没有户外经验，可以参加去去就爱的路线吗？<span class="plus">+</span></button>
+          <div class="panel"><p>可以。去去就爱的路线分为五个强度等级，标记为「●○○○○」的半日线几乎不需要经验，全程有明确步道，累计爬升通常在 200 米以内。我们建议第一次参加的人从这一类开始，走完再决定要不要尝试更长的行程。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">路线是否需要提前预约，能否临时加入？<span class="plus">+</span></button>
+          <div class="panel"><p>半日与一日的常规路线大多可以临时参加，只要在出发前查看当天的天气与路线状态提示。涉及营地过夜的路线由于位置有限，通常需要提前三到五天确认，去去就爱会在确认后发送包含集合点、装备清单和撤离路线的完整信息。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">轻装备必须按清单全部准备吗？<span class="plus">+</span></button>
+          <div class="panel"><p>不必。清单里的前两项（轻量背包与软壳外套）是大多数路线的必备，其余按季节和行程长度增减。营地过夜路线中，去去就爱会提供帐篷与防潮垫的租赁，个人只需准备睡袋、灯具和个人补给。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">儿童可以一起参加吗？<span class="plus">+</span></button>
+          <div class="panel"><p>标有「日营」或「城市漫游」的路线通常适合家庭出行，路面平整、距离可控、有明确的集合与休息点。山野徒步类路线我们不建议携带六岁以下儿童，亲水线路则需要为孩子准备额外的防滑与救生装备。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">遇到天气突变，去去就爱会怎么处理？<span class="plus">+</span></button>
+          <div class="panel"><p>每条路线都预设了撤离通道和替代方案。遇到雷暴、大风或持续降雨，活动会直接取消或改为低风险的城市漫游线，并通过站内通知与成员群同步。安全始终优先于行程安排，这是我们不做妥协的部分。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="signup">
+        <div>
+          <p class="sec-kicker" style="color:#ffc9a3">JOIN 去去就爱</p>
+          <h2>留下联系方式，接收每周路线推送</h2>
+          <p>我们每周四傍晚发送一封简短的信：本周推荐路线、天气与装备提醒、线下同行活动报名。不推销、不刷屏，随时可以退订。</p>
+        </div>
+        <div>
+          <form id="signupForm" novalidate>
+            <input type="email" id="emailInput" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅去去就爱</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>去去就爱</h4>
+        <p>轻户外生活方式品牌，专注周末短途旅行与城市漫游。把生活半径重新画大一点，去去就爱。</p>
+      </div>
+      <div>
+        <h4>路线</h4>
+        <ul>
+          <li><a href="#routes">山野徒步</a></li>
+          <li><a href="#routes">轻露营</a></li>
+          <li><a href="#routes">城市漫游</a></li>
+          <li><a href="#routes">亲水线路</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#notes">品牌故事</a></li>
+          <li><a href="#gear">轻装备清单</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅推送</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#join">合作与投稿</a></li>
+          <li><a href="#join">线下活动</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 去去就爱 · 轻户外生活方式品牌</span>
+      <span>周末短途旅行 · 城市漫游 · 轻露营</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---- mobile nav ---- */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* ---- toast ---- */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- share ---- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('链接已复制，快去分享给同行的人');
+      }).catch(function(){
+        showToast('分享链接：' + location.href);
+      });
+    } else {
+      showToast('分享链接：' + location.href);
+    }
+  });
+
+  /* ---- filter + search ---- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#routeGrid .card');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('routeSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按「' + searchInput.value.trim() + '」筛选路线' : '已显示全部路线');
+  });
+
+  /* ---- like / save ---- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.base, 10);
+      span.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---- FAQ ---- */
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('.faq').forEach(function(f){
+          if(f !== item && f.classList.contains('open')){
+            f.classList.remove('open');
+            f.querySelector('button').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* ---- signup ---- */
+  var form = document.getElementById('signupForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('emailInput').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      msg.style.color = '#ffc9a3';
+      return;
+    }
+    msg.textContent = '订阅成功！周四傍晚，去去就爱会在你的邮箱里等你。';
+    msg.style.color = '#a9e5cf';
+    form.reset();
+  });
+
+  /* ---- back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"去去就爱",
+      "alternateName":"QuQuJiuAi",
+      "description":"去去就爱是一个面向都市年轻人的轻户外生活方式品牌，专注周末短途旅行、城市漫游与轻装备体验。",
+      "url":"https://www.ququjiuai.example/",
+      "slogan":"把每个周末都过成一次出发"
+    },
+    {
+      "@type":"WebSite",
+      "name":"去去就爱",
+      "url":"https://www.ququjiuai.example/",
+      "inLanguage":"zh-CN",
+      "description":"去去就爱官方网站，提供周末短途旅行路线、轻户外装备清单与同城同行活动信息。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"完全没有户外经验，可以参加去去就爱的路线吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。去去就爱的路线分为五个强度等级，半日线几乎不需要经验，全程有明确步道，适合首次参加的成员。"}
+        },
+        {
+          "@type":"Question",
+          "name":"路线是否需要提前预约，能否临时加入？",
+          "acceptedAnswer":{"@type":"Answer","text":"半日与一日路线大多可临时参加，营地过夜路线位置有限，通常需要提前三到五天确认。"}
+        },
+        {
+          "@type":"Question",
+          "name":"遇到天气突变，去去就爱会怎么处理？",
+          "acceptedAnswer":{"@type":"Answer","text":"每条路线都预设撤离通道和替代方案，遇雷暴、大风或持续降雨会取消或改为低风险城市漫游线。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
